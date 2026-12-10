@@ -11,13 +11,30 @@
       href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,400..900&family=Plus+Jakarta+Sans:wght@200..800&display=swap"
       rel="stylesheet"
     />
-    <title>Document</title>
+    <script src="js/main.js" defer></script>
+    <link rel="icon" href="img/Logotipo2.webp" type="image/png" />
+    <title>Ikal-Soft Soluciones con Alma</title>
   </head>
   <body>
     <header class="navbar" id="inicio">
       <a href="#" class="logo"> <img src="img/Logotipo2.webp" alt="ikalSoft_header" /></a>
 
-      <nav>
+      <!--Botón hamburguesa-->
+      <button
+        class="menu-toggle"
+        id="menu-toggle"
+        type="button"
+        aria-label="Abrir Menú"
+        aria-expanded="false"
+        aria-controls="main-nav"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <!--Navegación-->
+      <nav class="main-nav" id="main-nav">
         <ul class="nav-links">
           <li><a href="#proyectos">Proyectos</a></li>
           <li><a href="#sobre-mi">Sobre Mí</a></li>
@@ -31,19 +48,19 @@
     </header>
 
     <section class="hero">
-      <span class="hero-badge"> Ingenieria · Diseño · Tecnología</span>
+      <span class="hero-badge"> Ingeniería · Diseño · Tecnología</span>
       <h1>Construyendo soluciones con <span>alma a tu medida</span></h1>
-      <p>¿Tienes una idea? Es suficiente para poder hacerla realidad. Una solución de software acorde a tu escencia.</p>
+      <p>¿Tienes una idea? Es suficiente para poder hacerla realidad. Una solución de software acorde a tu esencia.</p>
 
       <div class="hero-actions">
-        <a href="#" class="btn-primario">Ver Proyectos</a>
-        <a href="#" class="btn-secundario">Contáctame</a>
+        <a href="#proyectos" class="btn-primario">Ver Proyectos</a>
+        <a href="#contacto" class="btn-secundario">Contáctame</a>
       </div>
 
       <div class="hero-socials">
         <a href="https://github.com/TheCodeGuy2000" target="_blank">Github</a>
         <a href="" target="_blank">LinkedIn</a>
-        <a href="cv.pdf" target="_blank">CV</a>
+        <a href="CV_Jose_Emiliano_Rodriguez_ATS.pdf" target="_blank">CV</a>
       </div>
     </section>
 
