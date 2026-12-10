@@ -1,0 +1,20 @@
+[
+  {
+    "id": "sistema-ko",
+    "title": "Sistema de Administración KO",
+    "category": "web",
+    "description": "Gestión administrativa de gimnasios.",
+    "image": "img/projects/ko.webp",
+    "technologies": ["Angular", "ASP.NET Core", "PostgreSQL"],
+    "featured": true
+  },
+  {
+    "id": "mayablang",
+    "title": "MayabLang",
+    "category": "experimental",
+    "description": "Compilador de lenguaje maya a JVM.",
+    "image": "img/projects/mayablang.webp",
+    "technologies": ["C++", "Flex", "Bison"],
+    "featured": false
+  }
+]

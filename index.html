@@ -1,0 +1,605 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,400..900&family=Plus+Jakarta+Sans:wght@200..800&display=swap"
+      rel="stylesheet"
+    />
+    <title>Document</title>
+  </head>
+  <body>
+    <header class="navbar" id="inicio">
+      <a href="#" class="logo"> <img src="img/Logotipo2.webp" alt="ikalSoft_header" /></a>
+
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#sobre-mi">Sobre Mí</a></li>
+          <li><a href="#experiencia">Experiencia</a></li>
+          <li><a href="#tecnologias">Tecnologías</a></li>
+          <li>
+            <a href="#contacto" class="btn-contacto"> Contáctame </a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <span class="hero-badge"> Ingenieria · Diseño · Tecnología</span>
+      <h1>Construyendo soluciones con <span>alma a tu medida</span></h1>
+      <p>¿Tienes una idea? Es suficiente para poder hacerla realidad. Una solución de software acorde a tu escencia.</p>
+
+      <div class="hero-actions">
+        <a href="#" class="btn-primario">Ver Proyectos</a>
+        <a href="#" class="btn-secundario">Contáctame</a>
+      </div>
+
+      <div class="hero-socials">
+        <a href="https://github.com/TheCodeGuy2000" target="_blank">Github</a>
+        <a href="" target="_blank">LinkedIn</a>
+        <a href="cv.pdf" target="_blank">CV</a>
+      </div>
+    </section>
+
+    <section class="projects section-container" id="proyectos">
+      <div class="section-header">
+        <span class="section-badge"> 01 / Proyectos </span>
+
+        <h2>
+          Ideas que se convierten en
+          <span>realidad.</span>
+        </h2>
+
+        <p>Una selección de proyectos en los que la ingeniería, el diseño y la creatividad se encuentran.</p>
+      </div>
+
+      <div class="projects-featured">
+        <article class="card project-card project-card--featured">
+          <div class="project-image">
+            <img src="img/projects/ko_dashboard.webp" alt="koDashboard" loading="lazy" />
+          </div>
+
+          <div class="project-content">
+            <span class="project-category"> Desarrollo Web </span>
+            <h3>Sistema de Administración - K.O</h3>
+            <p>Plataforma web para la administración de alumnos, mensualidades y asistencias.</p>
+            <ul class="project-technologies">
+              <li>Angular</li>
+              <li>ASP.NET Core</li>
+              <li>PostgreSQL</li>
+            </ul>
+
+            <a href="#" class="project-link"> Ver Proyecto → </a>
+          </div>
+        </article>
+      </div>
+
+      <div class="projects-grid">
+        <article class="card project-card">
+          <div class="project-image">
+            <img
+              src="img/projects/capacitatec_login.webp"
+              alt="Panel de gestión de capacitación docente de CapacitaTec"
+              loading="lazy"
+            />
+          </div>
+
+          <div class="project-content">
+            <span class="project-category"> Software Institucional </span>
+
+            <h3>CapacitaTec</h3>
+
+            <p>
+              Plataforma institucional para la gestión, administración y seguimiento de los procesos de capacitación
+              docente del Tecnológico Nacional de México.
+            </p>
+
+            <ul class="project-technologies">
+              <li>Angular</li>
+              <li>ASP.NET Core</li>
+              <li>SQL Server</li>
+              <li>Flutter</li>
+            </ul>
+
+            <a href="#" class="project-link"> Ver Proyecto → </a>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <div class="project-image">
+            <img
+              src="img/projects/MayabLang_imagotipo.webp"
+              alt="Código fuente y resultado de compilación de MayabLang"
+              loading="lazy"
+            />
+          </div>
+
+          <div class="project-content">
+            <span class="project-category"> Lenguajes y Compiladores </span>
+
+            <h3>MayabLang</h3>
+
+            <p>
+              Lenguaje de programación inspirado en la lengua maya, cuyo compilador traduce código fuente directamente a
+              bytecode de la máquina virtual de Java.
+            </p>
+
+            <ul class="project-technologies">
+              <li>C++</li>
+              <li>Flex</li>
+              <li>Bison</li>
+              <li>JVM</li>
+            </ul>
+
+            <a
+              href="https://github.com/TheCodeGuy2000/MayabLang"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-link"
+            >
+              Ver Proyecto →
+            </a>
+          </div>
+        </article>
+        <!--Agregar aquí otro <article> para mostrar más proyectos :D>-->
+      </div>
+    </section>
+
+    <!-- Sobre mi -->
+    <section class="about section-container" id="sobre-mi">
+      <div class="section-header">
+        <span class="section-badge"> 02 / Sobre Mí</span>
+
+        <h2>
+          Detrás de cada línea,
+          <span>una historia.</span>
+        </h2>
+
+        <p>Conoce a la persona detrás de IkalSoft</p>
+      </div>
+
+      <!--Perfil profesional-->
+      <div class="about-grid">
+        <article class="card about-card about-profile">
+          <span class="about-label"> Mucho Gusto </span>
+
+          <h3>José Emiliano Rodríguez Cervantes</h3>
+
+          <span class="about-role"> Full Stack Developer </span>
+
+          <p>
+            Soy un desarrollador de software apasionado por transformar problemas reales en soluciones digitales
+            funcionales intuitivas y con identidad propia.
+          </p>
+
+          <p>
+            Creo en la tecnología como una herramienta para mejorar la vida de las personas, sin perder de vista la
+            creatividad y el aprendizaje continuo.
+          </p>
+        </article>
+
+        <!--Fotografía-->
+        <figure class="about-card about-photo">
+          <img src="img/about/emi.jpeg" alt="Retrato de José Emiliano Rodríguez Cervantes" loading="lazy" />
+        </figure>
+
+        <!--Formación académica-->
+        <article class="about-card about-education">
+          <span class="about-label">Formación académica</span>
+
+          <h3>Ingeniería en Sistemas Computacionales</h3>
+
+          <p>Tecnológico Nacional de México· Campus Chetumal</p>
+        </article>
+
+        <!--Filosofia-->
+        <article class="about-card about-philosophy">
+          <span class="about-label">Mi filosofía</span>
+
+          <blockquote>La tecnología también puede tener alma.</blockquote>
+
+          <p>Funcionalidad, sensibilidad y propósito.</p>
+        </article>
+
+        <!--Docencia-->
+        <article class="about-card about-teaching">
+          <span class="about-label">Compartir es preservar</span>
+
+          <h3>Docencia académica</h3>
+
+          <p>
+            Una nueva etapa dedicada a conectar la programación con el arte y el diseño, impulsando la creatividad
+            mediante la tecnología.
+          </p>
+        </article>
+
+        <!-- Ubicación -->
+        <article class="about-card about-location">
+          <span class="about-label">Desde México</span>
+
+          <h3>Chetumal, Quintana Roo</h3>
+
+          <p>Creando soluciones sin fronteras.</p>
+        </article>
+
+        <!-- Identidad de marca -->
+        <article class="about-card about-brand">
+          <div>
+            <span class="about-label">Mi identidad</span>
+
+            <h3>Soluciones con alma.</h3>
+
+            <p>Ingeniería con propósito.</p>
+          </div>
+
+          <img src="img/Logotipo2.webp" alt="IkalSoft" loading="lazy" />
+        </article>
+      </div>
+    </section>
+
+    <!--Experiencia-->
+    <section class="experience section-container" id="experiencia">
+      <div class="section-header">
+        <span class="section-badge"> 03 / Trayectoria </span>
+        <h2>
+          Un camino de
+          <span>constante evolución.</span>
+        </h2>
+
+        <p>
+          Cada experiencia, cada desafío y cada aprendizaje han contribuido a construír mi identidad como profesional.
+        </p>
+      </div>
+
+      <div class="timeline">
+        <!--Docencia-->
+        <article class="timeline-item">
+          <div class="timeline-date">Actualidad</div>
+
+          <div class="timeline-card timeline-card--upcoming">
+            <span class="timeline-category"> Nuevas oportunidades </span>
+
+            <h3>Docencia universitaria</h3>
+
+            <span class="timeline-company"> Arte, diseño y tecnología </span>
+
+            <p>
+              Compartiendo conocimientos y conectando la creatividad con la programación mediante el desarrollo de
+              experiencias digitales.
+            </p>
+
+            <ul class="project-technologies">
+              <li>Educación</li>
+              <li>Desarrollo Web</li>
+              <li>Unity</li>
+            </ul>
+          </div>
+        </article>
+
+        <!--Producto real-->
+        <article class="timeline-item">
+          <div class="timeline-date">2026</div>
+
+          <div class="timeline-card">
+            <span class="timeline-category"> Soluciones Académicas </span>
+
+            <h3>Desarrollador Full Stack</h3>
+
+            <span class="timeline-company"> Instituto Tecnológico de Chetumal </span>
+
+            <p>
+              Desarrollo de CapacitaTec, una plataforma institucional orientada a la gestión y seguimiento de los
+              procesos de capacitación docente.
+            </p>
+
+            <ul class="project-technologies">
+              <li>Angular</li>
+              <li>ASP.NET Core</li>
+              <li>SQL Server</li>
+              <li>Scrum</li>
+              <li>TDD</li>
+            </ul>
+          </div>
+        </article>
+
+        <!--Educación Dual-->
+        <article class="timeline-item">
+          <div class="timeline-date">2026</div>
+
+          <div class="timeline-card">
+            <span class="timeline-category"> Colaboración Profesional </span>
+
+            <h3>Desarrollo de Software</h3>
+
+            <span class="timeline-company"> Plenumsoft </span>
+
+            <p>
+              Formación empresarial y colaboración en entornos profesionales de desarrollo de software, aplicando buenas
+              prácticas de ingeniería, metodologías ágiles y pruebas automatizadas.
+            </p>
+
+            <ul class="project-technologies">
+              <li>Angular</li>
+              <li>C#</li>
+              <li>Flutter</li>
+              <li>AWS</li>
+              <li>Testing</li>
+            </ul>
+          </div>
+        </article>
+
+        <!--Carrera-->
+        <article class="timeline-item">
+          <div class="timeline-date">2022 - 2026</div>
+
+          <div class="timeline-card">
+            <span class="timeline-category"> Ingeniería en Sistemas Computacionales </span>
+
+            <h3>Formación profesional</h3>
+
+            <span class="timeline-company"> Instituto Tecnológico de Chetumal </span>
+
+            <p>
+              Formación empresarial y colaboración en entornos profesionales de desarrollo de software, aplicando buenas
+              prácticas de ingeniería, metodologías ágiles y pruebas automatizadas.
+            </p>
+
+            <ul class="project-technologies">
+              <li>POO</li>
+              <li>Ingeniería de Software</li>
+              <li>Desarrollo Web</li>
+              <li>Bases de Datos</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!--Tecnologías-->
+    <section class="skills section-container" id="tecnologias">
+      <div class="section-header">
+        <span class="section-badge"> 04 / Ecosistema tecnológico </span>
+
+        <h2>
+          Herramientas para
+          <span>crear posibilidades</span>
+        </h2>
+
+        <p>
+          Tecnologías y herramientas que me permiten transformar tus sueños en realidades escalables y con identidad
+          propia.
+        </p>
+      </div>
+
+      <div class="skills-grid">
+        <!--Frontend-->
+        <article class="skill-card skill-card--primary">
+          <span class="skill-label"> 01 / Área</span>
+
+          <h3>Frontend</h3>
+
+          <p>Interfaces intuitivas y experiencias digitales.</p>
+          <ul class="skill-technologies">
+            <li>
+              <img src="img/technologies/html5.svg" alt="" loading="lazy" />
+              HTML5
+            </li>
+            <li>
+              <img src="img/technologies/css.svg" alt="" loading="lazy" />
+              CSS3
+            </li>
+            <li>
+              <img src="img/technologies/javascript.svg" alt="" loading="lazy" />
+              JavaScript
+            </li>
+            <li>
+              <img src="img/technologies/typescript.svg" alt="" loading="lazy" />
+              TypeScript
+            </li>
+            <li>
+              <img src="img/technologies/angular.svg" alt="" loading="lazy" />
+              Angular
+            </li>
+            <li>
+              <img src="img/technologies/bootstrap.svg" alt="" loading="lazy" />
+              Bootstrap
+            </li>
+          </ul>
+        </article>
+
+        <!--Backend-->
+        <article class="skill-card skill-card--primary">
+          <span class="skill-label"> 02 / Área</span>
+
+          <h3>Backend</h3>
+
+          <p>Lógica de negocio, servicios y arquitectura.</p>
+          <ul class="skill-technologies">
+            <li>
+              <img src="img/technologies/dotnet.svg" alt="" loading="lazy" />
+              .NET/C#
+            </li>
+            <li>ASP.NET Core</li>
+            <li>Entity Framework Core</li>
+            <li>Rest API</li>
+          </ul>
+        </article>
+
+        <!--Bases de Datos-->
+        <article class="skill-card">
+          <span class="skill-label"> 03 / Área</span>
+
+          <h3>Bases de datos</h3>
+
+          <p>Persistencia e integridad de la información.</p>
+          <ul class="skill-technologies">
+            <li>
+              <img src="img/technologies/postgresql.svg" alt="" loading="lazy" />
+              PostgreSQL
+            </li>
+            <li>SQL Server</li>
+            <li>
+              <img src="img/technologies/mysql.svg" alt="" loading="lazy" />
+              MySQL
+            </li>
+            <li>
+              <img src="img/technologies/firebase.svg" alt="" loading="lazy" />
+              Firebase
+            </li>
+          </ul>
+        </article>
+
+        <!--Desarrollo móvil-->
+        <article class="skill-card">
+          <span class="skill-label"> 04 / Área</span>
+
+          <h3>Desarrollo móvil</h3>
+
+          <p>Experiencias y aplicaciones multiplataforma.</p>
+          <ul class="skill-technologies">
+            <li>
+              <img src="img/technologies/flutter.svg" alt="" loading="lazy" />
+              Flutter
+            </li>
+            <li>
+              <img src="img/technologies/dart.svg" alt="" loading="lazy" />
+              Dart
+            </li>
+          </ul>
+        </article>
+
+        <!-- Calidad de software -->
+        <article class="skill-card">
+          <span class="skill-label">05 / Área</span>
+
+          <h3>Calidad de software</h3>
+
+          <p>Pruebas y buenas prácticas de ingeniería.</p>
+
+          <ul class="skill-technologies">
+            <li>NUnit</li>
+            <li>Vitest</li>
+            <li>TDD</li>
+          </ul>
+        </article>
+
+        <!--Ingeniería y herramientas-->
+        <article class="skill-card skill-card--tools">
+          <span class="skill-label"> 06 / Área</span>
+
+          <h3>Ingeniería y herramientas</h3>
+
+          <p>Colaboración, gestión de proyectos y despliegue de software.</p>
+          <ul class="skill-technologies">
+            <li>Git</li>
+            <li>GitHub</li>
+            <li>Docker</li>
+            <li>AWS</li>
+            <li>Jira</li>
+            <li>Scrum y métodologías ágiles</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="contact section-container" id="contacto">
+      <div class="contact-panel">
+        <div class="contact-content">
+          <span class="section-badge"> 05 / Conectemos </span>
+
+          <h2>
+            Las grandes ideas comienzan con
+            <span>una conversación.</span>
+          </h2>
+
+          <p>
+            ¿Tienes un proyecto en mente una oportunidad profesional o simplemente una idea que te gustaría compartir?
+            Construyamos algo juntos.
+          </p>
+
+          <div class="contact-status">
+            <span class="status-dot"></span>
+            Abierto a nuevas oportunidades
+          </div>
+        </div>
+
+        <div class="contact-links">
+          <!-- Correo electrónico -->
+          <a href="mailto:tu-correo@ejemplo.com" class="contact-link">
+            <span class="contact-icon" aria-hidden="true"> ✉ </span>
+
+            <div class="contact-link-info">
+              <h3>Correo electrónico</h3>
+              <p>Hablemos de tu proyecto</p>
+            </div>
+
+            <span class="contact-arrow" aria-hidden="true"> ↗ </span>
+          </a>
+
+          <!-- LinkedIn -->
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="contact-link">
+            <span class="contact-icon" aria-hidden="true"> in </span>
+
+            <div class="contact-link-info">
+              <h3>LinkedIn</h3>
+              <p>Conectemos profesionalmente</p>
+            </div>
+
+            <span class="contact-arrow" aria-hidden="true"> ↗ </span>
+          </a>
+
+          <!-- GitHub -->
+          <a href="https://github.com/TheCodeGuy2000" target="_blank" rel="noopener noreferrer" class="contact-link">
+            <span class="contact-icon" aria-hidden="true"> GH </span>
+
+            <div class="contact-link-info">
+              <h3>GitHub</h3>
+              <p>Explora mi código</p>
+            </div>
+
+            <span class="contact-arrow" aria-hidden="true"> ↗ </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-main">
+          <div class="footer-brand">
+            <a href="#inicio" class="footer-logo">
+              <img src="img/Logotipo2.webp" alt="IkalSoft" loading="lazy" />
+            </a>
+
+            <p>Ingeniería con propósito. Soluciones con alma.</p>
+          </div>
+
+          <nav aria-label="Navegación del pie de página">
+            <ul class="footer-links">
+              <li><a href="#proyectos">Proyectos</a></li>
+              <li><a href="#sobre-mi">Sobre mí</a></li>
+              <li><a href="#experiencia">Experiencia</a></li>
+              <li><a href="#tecnologias">Tecnologías</a></li>
+            </ul>
+          </nav>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2026 IkalSoft · José Emiliano</p>
+
+          <p>Diseñado y desarrollado en México.</p>
+
+          <a href="#inicio" class="back-to-top"> Volver arriba ↑ </a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
