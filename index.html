@@ -12,6 +12,7 @@
       rel="stylesheet"
     />
     <script src="js/main.js" defer></script>
+    <script src="js/projects.js" defer></script>
     <link rel="icon" href="img/Logotipo2.webp" type="image/png" />
     <title>Ikal-Soft Soluciones con Alma</title>
   </head>
@@ -66,7 +67,7 @@
 
     <section class="projects section-container" id="proyectos">
       <div class="section-header">
-        <span class="section-badge"> 01 / Proyectos </span>
+        <span class="section-badge">01 / Proyectos</span>
 
         <h2>
           Ideas que se convierten en
@@ -76,96 +77,13 @@
         <p>Una selección de proyectos en los que la ingeniería, el diseño y la creatividad se encuentran.</p>
       </div>
 
-      <div class="projects-featured">
-        <article class="card project-card project-card--featured">
-          <div class="project-image">
-            <img src="img/projects/ko_dashboard.webp" alt="koDashboard" loading="lazy" />
-          </div>
+      <!-- Proyectos destacados -->
+      <div class="projects-featured" id="projects-featured"></div>
 
-          <div class="project-content">
-            <span class="project-category"> Desarrollo Web </span>
-            <h3>Sistema de Administración - K.O</h3>
-            <p>Plataforma web para la administración de alumnos, mensualidades y asistencias.</p>
-            <ul class="project-technologies">
-              <li>Angular</li>
-              <li>ASP.NET Core</li>
-              <li>PostgreSQL</li>
-            </ul>
+      <!-- Proyectos generales -->
+      <div class="projects-grid" id="projects-grid"></div>
 
-            <a href="#" class="project-link"> Ver Proyecto → </a>
-          </div>
-        </article>
-      </div>
-
-      <div class="projects-grid">
-        <article class="card project-card">
-          <div class="project-image">
-            <img
-              src="img/projects/capacitatec_login.webp"
-              alt="Panel de gestión de capacitación docente de CapacitaTec"
-              loading="lazy"
-            />
-          </div>
-
-          <div class="project-content">
-            <span class="project-category"> Software Institucional </span>
-
-            <h3>CapacitaTec</h3>
-
-            <p>
-              Plataforma institucional para la gestión, administración y seguimiento de los procesos de capacitación
-              docente del Tecnológico Nacional de México.
-            </p>
-
-            <ul class="project-technologies">
-              <li>Angular</li>
-              <li>ASP.NET Core</li>
-              <li>SQL Server</li>
-              <li>Flutter</li>
-            </ul>
-
-            <a href="#" class="project-link"> Ver Proyecto → </a>
-          </div>
-        </article>
-
-        <article class="card project-card">
-          <div class="project-image">
-            <img
-              src="img/projects/MayabLang_imagotipo.webp"
-              alt="Código fuente y resultado de compilación de MayabLang"
-              loading="lazy"
-            />
-          </div>
-
-          <div class="project-content">
-            <span class="project-category"> Lenguajes y Compiladores </span>
-
-            <h3>MayabLang</h3>
-
-            <p>
-              Lenguaje de programación inspirado en la lengua maya, cuyo compilador traduce código fuente directamente a
-              bytecode de la máquina virtual de Java.
-            </p>
-
-            <ul class="project-technologies">
-              <li>C++</li>
-              <li>Flex</li>
-              <li>Bison</li>
-              <li>JVM</li>
-            </ul>
-
-            <a
-              href="https://github.com/TheCodeGuy2000/MayabLang"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="project-link"
-            >
-              Ver Proyecto →
-            </a>
-          </div>
-        </article>
-        <!--Agregar aquí otro <article> para mostrar más proyectos :D>-->
-      </div>
+      <p id="projects-status" role="status"></p>
     </section>
 
     <!-- Sobre mi -->

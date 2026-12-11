@@ -1,0 +1,221 @@
+.back-link {
+  color: var(--deep-teal);
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.back-link:hover {
+  color: var(--secondary);
+}
+
+.project-detail {
+  padding-top: 4rem;
+}
+
+.detail-header {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  max-width: 900px;
+  margin-bottom: 3rem;
+}
+
+.detail-header h1 {
+  font-size: clamp(2.2rem, 5vw, 4rem);
+  line-height: 1.15;
+  color: var(--primary);
+}
+
+.detail-header p {
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+  line-height: 1.8;
+  max-width: 750px;
+}
+
+.detail-cover {
+  display: grid;
+  place-items: center;
+  padding: clamp(1rem, 4vw, 3rem);
+  background-color: var(--snow-white);
+  border: 1px solid var(--border-light);
+  border-radius: 24px;
+  margin-bottom: 2rem;
+}
+
+.detail-cover img {
+  width: 100%;
+  max-height: 600px;
+  object-fit: contain;
+}
+
+.detail-meta {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-bottom: 4rem;
+}
+
+.detail-meta-card {
+  padding: 1.5rem;
+  background-color: var(--surface-card);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-card);
+}
+
+.detail-meta-card span {
+  color: var(--deep-teal);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.detail-meta-card h3 {
+  color: var(--primary);
+  font-size: 1.1rem;
+  margin-top: 0.5rem;
+}
+
+.detail-overview {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 3rem;
+  margin-bottom: 4rem;
+}
+
+.detail-block h2 {
+  color: var(--primary);
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  margin: 0.75rem 0;
+}
+
+.detail-block p {
+  color: var(--text-secondary);
+  line-height: 1.8;
+}
+
+.detail-architecture {
+  padding: clamp(1.5rem, 4vw, 3rem);
+  border-radius: 24px;
+  margin-bottom: 4rem;
+
+  background: radial-gradient(ellipse at bottom right, rgba(20, 184, 166, 0.15), transparent 60%), var(--primary);
+}
+
+.detail-architecture .section-badge {
+  color: var(--fresh-teal);
+}
+
+.detail-architecture h2 {
+  color: var(--snow-white);
+  font-size: clamp(1.5rem, 3vw, 2.5rem);
+  margin: 1rem 0 2rem;
+}
+
+.architecture-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 1rem;
+}
+
+.architecture-card {
+  padding: 1.5rem;
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+}
+
+.architecture-card span {
+  color: var(--fresh-teal);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+}
+
+.architecture-card h3 {
+  color: var(--snow-white);
+  margin: 0.75rem 0;
+}
+
+.architecture-card p {
+  color: #cbd5e1;
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+.detail-features {
+  margin-bottom: 4rem;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 1rem;
+}
+
+.feature-card {
+  padding: 1.5rem;
+  gap: 0.75rem;
+
+  transition:
+    transform 0.4s var(--ease-fluid),
+    box-shadow 0.4s ease,
+    border-color 0.4s ease;
+}
+
+.feature-card h3 {
+  color: var(--primary);
+  font-size: 1.15rem;
+}
+
+.feature-card p {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.feature-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--fresh-teal);
+  box-shadow: var(--shadow-hover);
+}
+
+@media (max-width: 768px) {
+  .detail-overview {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .detail-header {
+    margin-bottom: 2rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .detail-meta {
+    grid-template-columns: 1fr;
+  }
+
+  .project-detail {
+    padding-top: 3rem;
+  }
+
+  .detail-header p {
+    font-size: 1rem;
+  }
+
+  .back-link {
+    font-size: 0.8rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .feature-card {
+    transition: none;
+  }
+
+  .feature-card:hover {
+    transform: none;
+  }
+}

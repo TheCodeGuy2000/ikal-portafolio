@@ -1,20 +1,32 @@
 [
   {
-    "id": "sistema-ko",
-    "title": "Sistema de Administración KO",
-    "category": "web",
-    "description": "Gestión administrativa de gimnasios.",
-    "image": "img/projects/ko.webp",
+    "id": "ko",
+    "title": "Sistema de Administración - K.O",
+    "category": "Desarrollo Web",
+    "description": "Plataforma web para la administración de alumnos, mensualidades y asistencias.",
+    "image": "img/projects/ko_dashboard.webp",
+    "imageAlt": "Panel de administración del gimnasio K.O.",
     "technologies": ["Angular", "ASP.NET Core", "PostgreSQL"],
     "featured": true
   },
   {
+    "id": "capacitatec",
+    "title": "CapacitaTec",
+    "category": "Software Institucional",
+    "description": "Plataforma institucional para la gestión, administración y seguimiento de los procesos de capacitación docente del Tecnológico Nacional de México.",
+    "image": "img/projects/capacitatec_login.webp",
+    "imageAlt": "Pantalla de acceso a CapacitaTec",
+    "technologies": ["Angular", "ASP.NET Core", "SQL Server", "Flutter"],
+    "featured": false
+  },
+  {
     "id": "mayablang",
     "title": "MayabLang",
-    "category": "experimental",
-    "description": "Compilador de lenguaje maya a JVM.",
-    "image": "img/projects/mayablang.webp",
-    "technologies": ["C++", "Flex", "Bison"],
+    "category": "Lenguajes y Compiladores",
+    "description": "Lenguaje de programación inspirado en la lengua maya, cuyo compilador traduce código fuente a bytecode de la máquina virtual de Java.",
+    "image": "img/projects/MayabLang_imagotipo.webp",
+    "imageAlt": "Imagotipo de MayabLang",
+    "technologies": ["C++", "Flex", "Bison", "JVM"],
     "featured": false
   }
 ]

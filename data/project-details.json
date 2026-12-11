@@ -1,0 +1,86 @@
+[
+  {
+    "id": "ko",
+    "title": "Sistema de Administración - K.O",
+    "category": "Desarrollo Web",
+    "description": "Plataforma web para la administración de alumnos, mensualidades y asistencias.",
+    "image": "img/projects/ko_dashboard.webp",
+    "imageAlt": "Panel de administración del gimnasio K.O.",
+    "technologies": ["Angular", "ASP.NET Core", "PostgreSQL"],
+    "featured": true,
+    "details": {
+      "type": "Cliente real",
+      "role": "Desarrollador Full Stack",
+      "year": "2026",
+      "problem": "La gestión administrativa de alumnos, mensualidades, asistencias y consumos requiere un seguimiento organizado y centralizado de la información.",
+      "solution": "Desarrollo de una plataforma web que centraliza los procesos administrativos del gimnasio, facilitando el seguimiento de alumnos y sus actividades.",
+      "architecture": [
+        {
+          "layer": "Frontend",
+          "technology": "Angular",
+          "description": "Interfaz de usuario y consumo de servicios REST."
+        },
+        {
+          "layer": "Backend",
+          "technology": "ASP.NET Core",
+          "description": "Lógica de negocio, validaciones y servicios REST."
+        },
+        {
+          "layer": "Persistencia",
+          "technology": "PostgreSQL",
+          "description": "Almacenamiento y gestión de información relacional."
+        }
+      ],
+      "features": [
+        {
+          "title": "Gestión de alumnos",
+          "description": "Registro, consulta y actualización de alumnos."
+        },
+        {
+          "title": "Control de mensualidades",
+          "description": "Seguimiento de pagos, vencimientos y recargos."
+        },
+        {
+          "title": "Asistencias mediante QR",
+          "description": "Registro digital de asistencias mediante códigos QR."
+        },
+        {
+          "title": "Registro de consumos",
+          "description": "Administración de consumos asociados a los alumnos."
+        }
+      ],
+      "gallery": [
+        {
+          "image": "img/projects/ko_dashboard.webp",
+          "title": "Panel de administración",
+          "description": "Vista general de los alumnos y sus actividades.",
+          "alt": "Dashboard administrativo del gimnasio K.O."
+        },
+        {
+          "image": "img/projects/ko_alumnoDetalles.webp",
+          "title": "Perfil del alumno",
+          "description": "Seguimiento individual de mensualidades y asistencias.",
+          "alt": "Perfil individual de un alumno"
+        },
+        {
+          "image": "img/projects/ko_cancelarMembresia.webp",
+          "title": "Administración de Membresías",
+          "description": "Cancelación o renovación de membresías según sea el caso.",
+          "alt": "Cancelación de una membresía"
+        },
+        {
+          "image": "img/projects/ko_formularioAlumno.webp",
+          "title": "Registra nuevos alumnos al gimnasio",
+          "description": "Prepara el registro para nuevos alumnos que están interesados en iniciar.",
+          "alt": "Formulario de registro de nuevos alumnos"
+        },
+        {
+          "image": "img/projects/ko_qr.webp",
+          "title": "Asistencias mediante QR",
+          "description": "Registro digital de asistencias mediante códigos QR.",
+          "alt": "Registro de asistencia con qr"
+        }
+      ]
+    }
+  }
+]

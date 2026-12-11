@@ -1,0 +1,234 @@
+/*Variables*/
+:root {
+  /*Colores*/
+  --primary: #0f172a;
+  --secondary: #0284c7;
+  --fresh-teal: #14b8a6;
+  --deep-teal: #0d9488;
+  --snow-white: #f8fafc;
+
+  --surface-card: #ffffff;
+  --border-light: #e2e8f0;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+
+  /*Dimensiones*/
+  --container-width: 1280px;
+  --radius-card: 16px;
+  --radius-button: 6px;
+
+  /* Espaciados */
+  --section-padding: 6rem 5%;
+  --grid-gap: 1rem;
+
+  /* Sombras */
+  --shadow-hover: 0 12px 30px rgba(13, 148, 136, 0.09);
+
+  /*Tipografía*/
+  --txt-principal: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  /*Transiciones*/
+  --ease-fluid: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.detail-gallery {
+  margin-bottom: 4rem;
+}
+
+.gallery-viewport {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--snow-white);
+  border: 1px solid var(--border-light);
+  border-radius: 24px;
+}
+
+.gallery-track {
+  display: flex;
+  transition: transform 0.7s var(--ease-fluid);
+}
+
+.gallery-slide {
+  box-sizing: border-box;
+  flex: 0 0 100%;
+  min-width: 0;
+  margin: 0;
+  aspect-ratio: 16 / 9;
+
+  display: grid;
+  place-items: center;
+
+  padding: clamp(1rem, 3vw, 2rem);
+}
+
+.gallery-slide img {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: contain;
+}
+
+.gallery-thumbnails {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 130px), 1fr));
+  gap: 0.75rem;
+}
+
+.gallery-thumbnail {
+  aspect-ratio: 16 / 10;
+  padding: 0.5rem;
+  background-color: var(--snow-white);
+  border: 2px solid transparent;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  opacity: 0.65;
+  transition: opacity 0.3s ease, border-color 0.3s ease, transform 0.4s var(--ease-fluid);
+}
+
+.gallery-thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.gallery-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1.5rem 0;
+}
+
+.gallery-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.gallery-info h3 {
+  color: var(--primary);
+  font-size: 1.2rem;
+  margin-bottom: 0.4rem;
+}
+
+.gallery-info p {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+#gallery-counter {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.gallery-button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+  display: grid;
+  place-items: center;
+
+  width: 44px;
+  height: 44px;
+
+  background-color: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(8px);
+  color: var(--deep-teal);
+
+  border: 1px solid var(--border-light);
+  border-radius: 50%;
+
+  font-size: 1.2rem;
+  cursor: pointer;
+
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease,
+    transform 0.4s var(--ease-fluid);
+}
+
+.gallery-prev {
+  left: 1rem;
+}
+
+.gallery-next {
+  right: 1rem;
+}
+
+.gallery-button:hover:not(:disabled) {
+  background-color: var(--deep-teal);
+  color: white;
+  transform: translateY(-50%) scale(1.08);
+}
+
+.gallery-button:active:not(:disabled) {
+  transform: translateY(-50%) scale(0.95);
+}
+
+.gallery-button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.gallery-thumbnail:hover {
+  opacity: 1;
+  transform: translateY(-3px);
+}
+
+.gallery-thumbnail.is-active {
+  opacity: 1;
+  border-color: var(--deep-teal);
+}
+
+.gallery-button:focus-visible,
+.gallery-thumbnail:focus-visible {
+  outline: 2px solid var(--secondary);
+  outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  .gallery-toolbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  #gallery-counter {
+    align-self: flex-end;
+  }
+
+  .gallery-prev { left: 0.5rem; }
+  .gallery-next { right: 0.5rem; }
+
+  .gallery-thumbnails {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .gallery-slide {
+    padding: 0.75rem;
+  }
+
+  .gallery-viewport {
+    border-radius: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gallery-track,
+  .gallery-button,
+  .gallery-thumbnail {
+    transition: none;
+  }
+
+  .gallery-button:hover:not(:disabled),
+  .gallery-button:active:not(:disabled) {
+    transform: translateY(-50%);
+  }
+
+  .gallery-thumbnail:hover {
+    transform: none;
+  }
+}
