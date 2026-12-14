@@ -15,7 +15,6 @@ async function loadProjects() {
 
     const projects = await response.json();
 
-    console.log(projects);
     renderProjects(projects);
 
     projectsStatus.textContent = "";

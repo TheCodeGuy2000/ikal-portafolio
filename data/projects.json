@@ -14,7 +14,7 @@
     "title": "CapacitaTec",
     "category": "Software Institucional",
     "description": "Plataforma institucional para la gestión, administración y seguimiento de los procesos de capacitación docente del Tecnológico Nacional de México.",
-    "image": "img/projects/capacitatec_login.webp",
+    "image": "img/projects/capacitaTec_login.webp",
     "imageAlt": "Pantalla de acceso a CapacitaTec",
     "technologies": ["Angular", "ASP.NET Core", "SQL Server", "Flutter"],
     "featured": false
