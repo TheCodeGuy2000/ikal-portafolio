@@ -1,0 +1,22 @@
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: visible;
+}
+
+.aurora-canvas {
+  position: absolute;
+
+  top: 0;
+  left: 50%;
+
+  width: 100vw;
+  max-width: none; /* Nuestra solución */
+
+  height: 100%;
+
+  transform: translateX(-50%);
+
+  z-index: -1;
+  pointer-events: none;
+}

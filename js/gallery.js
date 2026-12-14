@@ -31,13 +31,20 @@ function renderGallery(gallery) {
           ${gallery
             .map(
               (item) => `
-            <figure class="gallery-slide">
-              <img
-                src="${item.image}"
-                alt="${item.alt}"
-                loading="lazy"
-              />
-            </figure>
+       <figure class="gallery-slide">
+        <button
+            type="button"
+            class="gallery-expand"
+            aria-label="Ampliar ${item.title}"
+            >
+            <img
+            src="${item.image}"
+            alt="${item.alt}"
+            loading="lazy"
+            />
+        </button>
+
+        </figure>
           `,
             )
             .join("")}
@@ -104,6 +111,30 @@ function renderGallery(gallery) {
       </div>
 
     </section>
+
+    <dialog
+        id="gallery-lightbox"
+        class="gallery-lightbox"
+        aria-labelledby="lightbox-title"
+        >
+        <div class="lightbox-header">
+
+            <h3 id="lightbox-title"></h3>
+
+            <button
+            type="button"
+            id="lightbox-close"
+            class="lightbox-close"
+            aria-label="Cerrar imagen"
+            >
+            ×
+            </button>
+
+        </div>
+
+        <img id="lightbox-image" alt="" />
+
+        </dialog>
   `;
 }
 
@@ -127,7 +158,43 @@ function initGallery(gallery) {
 
   let currentIndex = 0;
 
-  // Actualizar la interfaz
+  //Elementos del Lightbox
+  const lightbox = document.getElementById("gallery-lightbox");
+  const lightboxImage = document.getElementById("lightbox-image");
+  const lightboxTitle = document.getElementById("lightbox-title");
+  const lightboxClose = document.getElementById("lightbox-close");
+
+  const expandButtons = document.querySelectorAll(".gallery-expand");
+
+  //Abrir imagen ampliada
+  function openLightbox() {
+    const currentImage = gallery[currentIndex];
+
+    lightboxImage.src = currentImage.image;
+    lightboxImage.alt = currentImage.alt;
+    lightboxTitle.textContent = currentImage.title;
+
+    lightbox.showModal();
+  }
+
+  //Eventos de apertura
+  expandButtons.forEach((button) => {
+    button.addEventListener("click", openLightbox);
+  });
+
+  //Cerrar mediante botón X
+  lightboxClose.addEventListener("click", () => {
+    lightbox.close();
+  });
+
+  //Cerrar al pulsar sobre el fondo
+  lightbox.addEventListener("click", (event) => {
+    if (event.target === lightbox) {
+      lightbox.close();
+    }
+  });
+
+  //Actualizar la interfaz
   function updateGallery() {
     track.style.transform = `translateX(-${currentIndex * 100}%)`;
 
