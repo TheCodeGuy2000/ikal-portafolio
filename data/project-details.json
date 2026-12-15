@@ -82,5 +82,98 @@
         }
       ]
     }
+  },
+  {
+    "id": "capacitatec",
+    "title": "CapacitaTec",
+    "category": "Sistema Institucional",
+    "description": "Plataforma web y móvil para la centralización y automatización de la capacitación docente del ITCH.",
+    "image": "img/projects/capacitaTec_login.webp",
+    "imageAlt": "Login de CapacitaTec.",
+    "technologies": ["Angular", "ASP.NET Core", "SQLServer", "Flutter"],
+    "featured": false,
+    "details": {
+      "type": "Cliente real",
+      "role": "Desarrollador Full Stack",
+      "year": "2026",
+      "problem": "La administración del Programa Institucional de Formación Docente y Actualización Profesional representaba altos indices de carga adminsitrativa por el manejo de herramientas no centralizadas.",
+      "solution": "Automatización y centralización del programa de capacitación mediante un sistema web y móvil que permite el control de perfiles de docentes y el seguimiento eficiente de las actividades formativas institucionales.",
+      "architecture": [
+        {
+          "layer": "Frontend",
+          "technology": "Angular",
+          "description": "Interfaz de usuario y consumo de servicios REST."
+        },
+        {
+          "layer": "Frontend",
+          "technology": "Flutter",
+          "description": "Interfaz de usuario para móviles."
+        },
+        {
+          "layer": "Backend",
+          "technology": "ASP.NET Core",
+          "description": "Lógica de negocio, validaciones y servicios REST."
+        },
+        {
+          "layer": "Persistencia",
+          "technology": "SQLServer",
+          "description": "Almacenamiento y gestión de información relacional."
+        }
+      ],
+      "features": [
+        {
+          "title": "Gestión de docentes",
+          "description": "Registro, consulta y capacitación de docentes."
+        },
+        {
+          "title": "Monitorización de Formación",
+          "description": "Creación, aprobación y seguimiento de cursos."
+        },
+        {
+          "title": "Asistencias mediante QR",
+          "description": "Registro digital de asistencias mediante códigos QR."
+        },
+        {
+          "title": "Generación de reportes semestrales",
+          "description": "Generación de reportes semestrales sobre el desempeño formativo de los docentes."
+        },
+        {
+          "title": "Historial formativo institucional",
+          "description": "Historial formativo docente para el seguimiento de sus horas totales en cursos y certificados internos o externos."
+        }
+      ],
+      "gallery": [
+        {
+          "image": "img/projects/ko_dashboard.webp",
+          "title": "Panel de administración",
+          "description": "Vista general de los alumnos y sus actividades.",
+          "alt": "Dashboard administrativo del gimnasio K.O."
+        },
+        {
+          "image": "img/projects/ko_alumnoDetalles.webp",
+          "title": "Perfil del alumno",
+          "description": "Seguimiento individual de mensualidades y asistencias.",
+          "alt": "Perfil individual de un alumno"
+        },
+        {
+          "image": "img/projects/ko_cancelarMembresia.webp",
+          "title": "Administración de Membresías",
+          "description": "Cancelación o renovación de membresías según sea el caso.",
+          "alt": "Cancelación de una membresía"
+        },
+        {
+          "image": "img/projects/ko_formularioAlumno.webp",
+          "title": "Registra nuevos alumnos al gimnasio",
+          "description": "Prepara el registro para nuevos alumnos que están interesados en iniciar.",
+          "alt": "Formulario de registro de nuevos alumnos"
+        },
+        {
+          "image": "img/projects/ko_qr.webp",
+          "title": "Asistencias mediante QR",
+          "description": "Registro digital de asistencias mediante códigos QR.",
+          "alt": "Registro de asistencia con qr"
+        }
+      ]
+    }
   }
 ]

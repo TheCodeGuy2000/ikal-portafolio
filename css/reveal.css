@@ -1,0 +1,64 @@
+:root {
+  --reveal-duration: 900ms;
+  --reveal-distance: 30px;
+  --reveal-stagger: 120ms;
+}
+
+/* Estado inicial */
+
+.reveal.is-pending {
+  opacity: 0;
+  translate: 0 var(--reveal-distance);
+}
+
+/* Estado de animación */
+
+.reveal.is-animating {
+  animation: reveal-in
+    var(--reveal-duration)
+    var(--ease-fluid, ease-out)
+    both;
+
+  animation-delay: calc(
+    var(--reveal-index, 0) * var(--reveal-stagger)
+  );
+}
+
+/* Estado final permanente */
+
+.reveal.is-visible {
+  opacity: 1;
+  translate: none;
+}
+
+/* Fotogramas */
+
+@keyframes reveal-in {
+  from {
+    opacity: 0;
+    translate: 0 var(--reveal-distance);
+  }
+
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+/* Accesibilidad */
+
+.reveal.is-pending:focus-within,
+.reveal.is-animating:focus-within {
+  animation: none;
+  opacity: 1;
+  translate: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal.is-pending,
+  .reveal.is-animating {
+    animation: none;
+    opacity: 1;
+    translate: none;
+  }
+}
