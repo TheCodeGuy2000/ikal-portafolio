@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="css/styles.css" />
     <link rel="stylesheet" href="css/aurora.css" />
+    <link rel="stylesheet" href="css/reveal.css" />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
@@ -13,8 +15,10 @@
       rel="stylesheet"
     />
     <script src="js/main.js" defer></script>
+    <script src="js/reveal.js" defer></script>
     <script src="js/projects.js" defer></script>
     <script src="js/aurora.js" defer></script>
+
     <link rel="icon" href="img/Logotipo2.webp" type="image/png" />
     <title>Ikal-Soft Soluciones con Alma</title>
   </head>
@@ -50,63 +54,70 @@
       </nav>
     </header>
 
-    <section class="hero">
+    <section class="hero" data-stagger>
       <!--Aurora-->
       <canvas id="aurora-canvas" class="aurora-canvas" aria-hidden="true"></canvas>
 
-      <span class="hero-badge"> Ingeniería · Diseño · Tecnología</span>
-      <h1>Construyendo soluciones con <span>alma a tu medida</span></h1>
-      <p>¿Tienes una idea? Es suficiente para poder hacerla realidad. Una solución de software acorde a tu esencia.</p>
+      <span class="hero-badge reveal"> Ingeniería · Diseño · Tecnología</span>
+      <h1 class="reveal">Construyendo soluciones con <span>alma a tu medida</span></h1>
+      <p class="reveal">
+        ¿Tienes una idea? Es suficiente para poder hacerla realidad. Una solución de software acorde a tu esencia.
+      </p>
 
-      <div class="hero-actions">
+      <div class="hero-actions reveal">
         <a href="#proyectos" class="btn-primario">Ver Proyectos</a>
         <a href="#contacto" class="btn-secundario">Contáctame</a>
       </div>
 
-      <div class="hero-socials">
+      <div class="hero-socials reveal">
         <a href="https://github.com/TheCodeGuy2000" target="_blank">Github</a>
-        <a href="" target="_blank">LinkedIn</a>
+        <a href="https://www.linkedin.com/in/jos%C3%A9-emiliano-rodriguez-cervantes-9271b82a2/" target="_blank"
+          >LinkedIn</a
+        >
         <a href="CV_Jose_Emiliano_Rodriguez_ATS.pdf" target="_blank">CV</a>
       </div>
     </section>
 
+    <!--Proyectos-->
     <section class="projects section-container" id="proyectos">
-      <div class="section-header">
-        <span class="section-badge">01 / Proyectos</span>
+      <div class="section-header" data-stagger>
+        <span class="section-badge reveal">01 / Proyectos</span>
 
-        <h2>
+        <h2 class="reveal">
           Ideas que se convierten en
           <span>realidad.</span>
         </h2>
 
-        <p>Una selección de proyectos en los que la ingeniería, el diseño y la creatividad se encuentran.</p>
+        <p class="reveal">
+          Una selección de proyectos en los que la ingeniería, el diseño y la creatividad se encuentran.
+        </p>
       </div>
 
       <!-- Proyectos destacados -->
-      <div class="projects-featured" id="projects-featured"></div>
+      <div class="projects-featured" data-stagger id="projects-featured"></div>
 
       <!-- Proyectos generales -->
-      <div class="projects-grid" id="projects-grid"></div>
+      <div class="projects-grid" data-stagger id="projects-grid"></div>
 
       <p id="projects-status" role="status"></p>
     </section>
 
     <!-- Sobre mi -->
     <section class="about section-container" id="sobre-mi">
-      <div class="section-header">
-        <span class="section-badge"> 02 / Sobre Mí</span>
+      <div class="section-header" data-stagger>
+        <span class="section-badge reveal"> 02 / Sobre Mí</span>
 
-        <h2>
+        <h2 class="reveal">
           Detrás de cada línea,
           <span>una historia.</span>
         </h2>
 
-        <p>Conoce a la persona detrás de IkalSoft</p>
+        <p class="reveal">Conoce a la persona detrás de IkalSoft</p>
       </div>
 
       <!--Perfil profesional-->
-      <div class="about-grid">
-        <article class="card about-card about-profile">
+      <div class="about-grid" data-stagger>
+        <article class="card about-card about-profile reveal">
           <span class="about-label"> Mucho Gusto </span>
 
           <h3>José Emiliano Rodríguez Cervantes</h3>
@@ -125,12 +136,12 @@
         </article>
 
         <!--Fotografía-->
-        <figure class="about-card about-photo">
+        <figure class="about-card about-photo reveal">
           <img src="img/about/emi.jpeg" alt="Retrato de José Emiliano Rodríguez Cervantes" loading="lazy" />
         </figure>
 
         <!--Formación académica-->
-        <article class="about-card about-education">
+        <article class="about-card about-education reveal">
           <span class="about-label">Formación académica</span>
 
           <h3>Ingeniería en Sistemas Computacionales</h3>
@@ -139,7 +150,7 @@
         </article>
 
         <!--Filosofia-->
-        <article class="about-card about-philosophy">
+        <article class="about-card about-philosophy reveal">
           <span class="about-label">Mi filosofía</span>
 
           <blockquote>La tecnología también puede tener alma.</blockquote>
@@ -148,7 +159,7 @@
         </article>
 
         <!--Docencia-->
-        <article class="about-card about-teaching">
+        <article class="about-card about-teaching reveal">
           <span class="about-label">Compartir es preservar</span>
 
           <h3>Docencia académica</h3>
@@ -160,7 +171,7 @@
         </article>
 
         <!-- Ubicación -->
-        <article class="about-card about-location">
+        <article class="about-card about-location reveal">
           <span class="about-label">Desde México</span>
 
           <h3>Chetumal, Quintana Roo</h3>
@@ -169,7 +180,7 @@
         </article>
 
         <!-- Identidad de marca -->
-        <article class="about-card about-brand">
+        <article class="about-card about-brand reveal">
           <div>
             <span class="about-label">Mi identidad</span>
 
@@ -185,21 +196,21 @@
 
     <!--Experiencia-->
     <section class="experience section-container" id="experiencia">
-      <div class="section-header">
-        <span class="section-badge"> 03 / Trayectoria </span>
-        <h2>
+      <div class="section-header" data-stagger>
+        <span class="section-badge reveal"> 03 / Trayectoria </span>
+        <h2 class="reveal">
           Un camino de
           <span>constante evolución.</span>
         </h2>
 
-        <p>
+        <p class="reveal">
           Cada experiencia, cada desafío y cada aprendizaje han contribuido a construír mi identidad como profesional.
         </p>
       </div>
 
-      <div class="timeline">
+      <div class="timeline" data-stagger>
         <!--Docencia-->
-        <article class="timeline-item">
+        <article class="timeline-item reveal">
           <div class="timeline-date">Actualidad</div>
 
           <div class="timeline-card timeline-card--upcoming">
@@ -223,7 +234,7 @@
         </article>
 
         <!--Producto real-->
-        <article class="timeline-item">
+        <article class="timeline-item reveal">
           <div class="timeline-date">2026</div>
 
           <div class="timeline-card">
@@ -249,7 +260,7 @@
         </article>
 
         <!--Educación Dual-->
-        <article class="timeline-item">
+        <article class="timeline-item reveal">
           <div class="timeline-date">2026</div>
 
           <div class="timeline-card">
@@ -275,7 +286,7 @@
         </article>
 
         <!--Carrera-->
-        <article class="timeline-item">
+        <article class="timeline-item reveal">
           <div class="timeline-date">2022 - 2026</div>
 
           <div class="timeline-card">
@@ -303,23 +314,23 @@
 
     <!--Tecnologías-->
     <section class="skills section-container" id="tecnologias">
-      <div class="section-header">
-        <span class="section-badge"> 04 / Ecosistema tecnológico </span>
+      <div class="section-header" data-stagger>
+        <span class="section-badge reveal"> 04 / Ecosistema tecnológico </span>
 
-        <h2>
+        <h2 class="reveal">
           Herramientas para
           <span>crear posibilidades</span>
         </h2>
 
-        <p>
+        <p class="reveal">
           Tecnologías y herramientas que me permiten transformar tus sueños en realidades escalables y con identidad
           propia.
         </p>
       </div>
 
-      <div class="skills-grid">
+      <div class="skills-grid" data-stagger>
         <!--Frontend-->
-        <article class="skill-card skill-card--primary">
+        <article class="skill-card skill-card--primary reveal">
           <span class="skill-label"> 01 / Área</span>
 
           <h3>Frontend</h3>
@@ -354,7 +365,7 @@
         </article>
 
         <!--Backend-->
-        <article class="skill-card skill-card--primary">
+        <article class="skill-card skill-card--primary reveal">
           <span class="skill-label"> 02 / Área</span>
 
           <h3>Backend</h3>
@@ -372,7 +383,7 @@
         </article>
 
         <!--Bases de Datos-->
-        <article class="skill-card">
+        <article class="skill-card reveal">
           <span class="skill-label"> 03 / Área</span>
 
           <h3>Bases de datos</h3>
@@ -396,7 +407,7 @@
         </article>
 
         <!--Desarrollo móvil-->
-        <article class="skill-card">
+        <article class="skill-card reveal">
           <span class="skill-label"> 04 / Área</span>
 
           <h3>Desarrollo móvil</h3>
@@ -415,7 +426,7 @@
         </article>
 
         <!-- Calidad de software -->
-        <article class="skill-card">
+        <article class="skill-card reveal">
           <span class="skill-label">05 / Área</span>
 
           <h3>Calidad de software</h3>
@@ -430,7 +441,7 @@
         </article>
 
         <!--Ingeniería y herramientas-->
-        <article class="skill-card skill-card--tools">
+        <article class="skill-card skill-card--tools reveal">
           <span class="skill-label"> 06 / Área</span>
 
           <h3>Ingeniería y herramientas</h3>
@@ -451,28 +462,28 @@
     <!-- Contacto -->
     <section class="contact section-container" id="contacto">
       <div class="contact-panel">
-        <div class="contact-content">
-          <span class="section-badge"> 05 / Conectemos </span>
+        <div class="contact-content" data-stagger>
+          <span class="section-badge reveal"> 05 / Conectemos </span>
 
-          <h2>
+          <h2 class="reveal">
             Las grandes ideas comienzan con
             <span>una conversación.</span>
           </h2>
 
-          <p>
+          <p class="reveal">
             ¿Tienes un proyecto en mente una oportunidad profesional o simplemente una idea que te gustaría compartir?
             Construyamos algo juntos.
           </p>
 
-          <div class="contact-status">
+          <div class="contact-status reveal">
             <span class="status-dot"></span>
             Abierto a nuevas oportunidades
           </div>
         </div>
 
-        <div class="contact-links">
+        <div class="contact-links" data-stagger>
           <!-- Correo electrónico -->
-          <a href="mailto:tu-correo@ejemplo.com" class="contact-link">
+          <a href="mailto:EmiRodriguez_224@outlook.com" class="contact-link reveal">
             <span class="contact-icon" aria-hidden="true"> ✉ </span>
 
             <div class="contact-link-info">
@@ -484,7 +495,12 @@
           </a>
 
           <!-- LinkedIn -->
-          <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="contact-link">
+          <a
+            href="https://www.linkedin.com/in/jos%C3%A9-emiliano-rodriguez-cervantes-9271b82a2/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-link reveal"
+          >
             <span class="contact-icon" aria-hidden="true"> in </span>
 
             <div class="contact-link-info">
@@ -496,7 +512,12 @@
           </a>
 
           <!-- GitHub -->
-          <a href="https://github.com/TheCodeGuy2000" target="_blank" rel="noopener noreferrer" class="contact-link">
+          <a
+            href="https://github.com/TheCodeGuy2000"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-link reveal"
+          >
             <span class="contact-icon" aria-hidden="true"> GH </span>
 
             <div class="contact-link-info">

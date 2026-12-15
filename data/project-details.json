@@ -82,5 +82,98 @@
         }
       ]
     }
+  },
+  {
+    "id": "capacitatec",
+    "title": "CapacitaTec",
+    "category": "Sistema Institucional",
+    "description": "Plataforma web y móvil para la centralización y automatización de la capacitación docente del ITCH.",
+    "image": "img/projects/capacitaTec_login.webp",
+    "imageAlt": "Login de CapacitaTec.",
+    "technologies": ["Angular", "ASP.NET Core", "SQLServer", "Flutter"],
+    "featured": false,
+    "details": {
+      "type": "Cliente real",
+      "role": "Desarrollador Full Stack",
+      "year": "2026",
+      "problem": "La administración del Programa Institucional de Formación Docente y Actualización Profesional representaba altos indices de carga adminsitrativa por el manejo de herramientas no centralizadas.",
+      "solution": "Automatización y centralización del programa de capacitación mediante un sistema web y móvil que permite el control de perfiles de docentes y el seguimiento eficiente de las actividades formativas institucionales.",
+      "architecture": [
+        {
+          "layer": "Frontend",
+          "technology": "Angular",
+          "description": "Interfaz de usuario y consumo de servicios REST."
+        },
+        {
+          "layer": "Frontend",
+          "technology": "Flutter",
+          "description": "Interfaz de usuario para móviles."
+        },
+        {
+          "layer": "Backend",
+          "technology": "ASP.NET Core",
+          "description": "Lógica de negocio, validaciones y servicios REST."
+        },
+        {
+          "layer": "Persistencia",
+          "technology": "SQLServer",
+          "description": "Almacenamiento y gestión de información relacional."
+        }
+      ],
+      "features": [
+        {
+          "title": "Gestión de docentes",
+          "description": "Registro, consulta y capacitación de docentes."
+        },
+        {
+          "title": "Monitorización de Formación",
+          "description": "Creación, aprobación y seguimiento de cursos."
+        },
+        {
+          "title": "Asistencias mediante QR",
+          "description": "Registro digital de asistencias mediante códigos QR."
+        },
+        {
+          "title": "Generación de reportes semestrales",
+          "description": "Generación de reportes semestrales sobre el desempeño formativo de los docentes."
+        },
+        {
+          "title": "Historial formativo institucional",
+          "description": "Historial formativo docente para el seguimiento de sus horas totales en cursos y certificados internos o externos."
+        }
+      ],
+      "gallery": [
+        {
+          "image": "img/projects/capacitatec/dashboard.webp",
+          "title": "Panel de administración",
+          "description": "Vista general cursos, docentes registrados y constancias emitidas.",
+          "alt": "Dashboard administrativo de CapacitaTec desde rol Desarrollo Académico."
+        },
+        {
+          "image": "img/projects/capacitatec/programas_capacitacion.webp",
+          "title": "Catálogo de planes de capacitación docente",
+          "description": "Planes de capacitación docente activos, cancelados o pendientes de diferentes departamentos.",
+          "alt": "Catálogo de planes de capacitación docente"
+        },
+        {
+          "image": "img/projects/capacitatec/detalles_programa.webp",
+          "title": "Detalles de un plan de capacitación",
+          "description": "Observar fechas, horas, instructores, y demás detalles de un plan.",
+          "alt": "Detalles de un plan de capacitación"
+        },
+        {
+          "image": "img/projects/capacitatec/perfil-docente.webp",
+          "title": "Perfil docente",
+          "description": "Seguimiento de las horas de capacitación docente, sus constancias emitdas y nivel de estudios.",
+          "alt": "Perfil de docente"
+        },
+        {
+          "image": "img/projects/capacitatec/generacion_reportes.webp",
+          "title": "Generación de reportes",
+          "description": "Generación de reportes semestrales para la planeación institucional y toma de decisiones.",
+          "alt": "Generación de reportes"
+        }
+      ]
+    }
   }
 ]
