@@ -144,34 +144,34 @@
       ],
       "gallery": [
         {
-          "image": "img/projects/ko_dashboard.webp",
+          "image": "img/projects/capacitatec/dashboard.webp",
           "title": "Panel de administración",
-          "description": "Vista general de los alumnos y sus actividades.",
-          "alt": "Dashboard administrativo del gimnasio K.O."
+          "description": "Vista general cursos, docentes registrados y constancias emitidas.",
+          "alt": "Dashboard administrativo de CapacitaTec desde rol Desarrollo Académico."
         },
         {
-          "image": "img/projects/ko_alumnoDetalles.webp",
-          "title": "Perfil del alumno",
-          "description": "Seguimiento individual de mensualidades y asistencias.",
-          "alt": "Perfil individual de un alumno"
+          "image": "img/projects/capacitatec/programas_capacitacion.webp",
+          "title": "Catálogo de planes de capacitación docente",
+          "description": "Planes de capacitación docente activos, cancelados o pendientes de diferentes departamentos.",
+          "alt": "Catálogo de planes de capacitación docente"
         },
         {
-          "image": "img/projects/ko_cancelarMembresia.webp",
-          "title": "Administración de Membresías",
-          "description": "Cancelación o renovación de membresías según sea el caso.",
-          "alt": "Cancelación de una membresía"
+          "image": "img/projects/capacitatec/detalles_programa.webp",
+          "title": "Detalles de un plan de capacitación",
+          "description": "Observar fechas, horas, instructores, y demás detalles de un plan.",
+          "alt": "Detalles de un plan de capacitación"
         },
         {
-          "image": "img/projects/ko_formularioAlumno.webp",
-          "title": "Registra nuevos alumnos al gimnasio",
-          "description": "Prepara el registro para nuevos alumnos que están interesados en iniciar.",
-          "alt": "Formulario de registro de nuevos alumnos"
+          "image": "img/projects/capacitatec/perfil-docente.webp",
+          "title": "Perfil docente",
+          "description": "Seguimiento de las horas de capacitación docente, sus constancias emitdas y nivel de estudios.",
+          "alt": "Perfil de docente"
         },
         {
-          "image": "img/projects/ko_qr.webp",
-          "title": "Asistencias mediante QR",
-          "description": "Registro digital de asistencias mediante códigos QR.",
-          "alt": "Registro de asistencia con qr"
+          "image": "img/projects/capacitatec/generacion_reportes.webp",
+          "title": "Generación de reportes",
+          "description": "Generación de reportes semestrales para la planeación institucional y toma de decisiones.",
+          "alt": "Generación de reportes"
         }
       ]
     }
