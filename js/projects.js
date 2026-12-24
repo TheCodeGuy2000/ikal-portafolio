@@ -27,7 +27,7 @@ async function loadProjects() {
 
 function createProjectCard(project) {
   return `
-    <article class="card project-card
+    <article class="card project-card reveal
       ${project.featured ? "project-card--featured" : ""}">
 
       <div class="project-image">
@@ -54,12 +54,16 @@ function createProjectCard(project) {
 
         </ul>
 
-        <a
-          href="project.html?id=${encodeURIComponent(project.id)}"
-          class="project-link"
-        >
-          Ver Proyecto →
-        </a>
+        ${
+          project.comingSoon
+            ? `<span class="project-coming-soon project-link">Próximamente</span>`
+            : `<a
+                href="project.html?id=${encodeURIComponent(project.id)}"
+                class="project-link"
+              >
+                Ver Proyecto →
+              </a>`
+        }
 
       </div>
 
@@ -77,6 +81,8 @@ function renderProjects(projects) {
   projectsContainer.innerHTML = regularProjects.map(createProjectCard).join("");
 
   featuredContainer.hidden = featuredProjects.length === 0;
+
+  refreshReveal();
 }
 
 loadProjects();
