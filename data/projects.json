@@ -20,13 +20,14 @@
     "featured": false
   },
   {
-    "id": "mayablang",
-    "title": "MayabLang",
-    "category": "Lenguajes y Compiladores",
-    "description": "Lenguaje de programación inspirado en la lengua maya, cuyo compilador traduce código fuente a bytecode de la máquina virtual de Java.",
-    "image": "img/projects/MayabLang_imagotipo.webp",
-    "imageAlt": "Imagotipo de MayabLang",
-    "technologies": ["C++", "Flex", "Bison", "JVM"],
-    "featured": false
+    "id": "proximamente",
+    "title": "La próxima idea.",
+    "category": "En el horizonte",
+    "description": "Toda solución comienza con una idea. Nuevas posibilidades están tomando forma, combinando ingeniería, creatividad y propósito.",
+    "image": "img/proximamente.webp",
+    "imageAlt": "Ilustración abstracta de los próximos proyectos de IkalSoft",
+    "technologies": ["Creatividad", "Innovación", "Ingeniería"],
+    "featured": false,
+    "comingSoon": true
   }
 ]
